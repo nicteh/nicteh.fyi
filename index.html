@@ -19,6 +19,8 @@
     <!-- Publication list: spacing of the key -->
     <style>
       .pub-key > span { display: inline-block; margin-right: 1.5rem; }
+      /* Publications block: a bit wider on mid-size screens so venue lines fit */
+      @media (min-width: 992px) and (max-width: 1199.98px) { main.pubs-wide { max-width: 1000px; } }
     </style>
 
   </head>
@@ -108,10 +110,9 @@
 
       </main>
 
-      <main role="main" class="container">
+      <main role="main" class="container pubs-wide">
        <div class="row">
-        <div class="col-sm-1"></div>
-        <div class="col-sm-11" section id="pubs">
+        <div class="col-12" section id="pubs">
           <hr>
           <h3 class="display-5">Publications</h3>
           <hr>
@@ -123,11 +124,81 @@
           <div class="alert alert-secondary pub-key py-2 mb-4">
             <span><span class="badge badge-warning">S</span> Survey <b>(2)</b></span>
             <span><span class="badge badge-danger">J</span> Journal <b>(7)</b></span>
-            <span><span class="badge badge-success">C</span> Conference <b>(34)</b></span>
+            <span><span class="badge badge-success">C</span> Conference <b>(48)</b></span>
             <span><span class="badge badge-primary">S</span> Short conference <b>(6)</b></span>
           </div>
           <h4 id="pubs-2027">2027</h4>
           <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <b>The Price of Fairness in Temporal Fair Division</b><br>
+              <i>Kui-Wang Choi, Minming Li, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C48</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>EFX for Chores with Additive and Subadditive Costs: Approximations and Inapproximability</b><br>
+              <i>Mahyar Afshinmehr, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C47</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Temporal Participatory Budgeting with Proportionality Guarantees</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C46</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Borrowed Stars: Incentive-Compatible Reputation Transfer in Online Marketplaces</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C45</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Online Fair Division Beyond Additive Valuations</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C44</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Core Stability in Temporal Voting</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C43</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Closing Gaps in Temporal Fair Division for Chores</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C42</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2611.25892" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Online Fair Division with Frequency Predictions</b><br>
+              <i>Tzeh Yuan Neoh, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C41</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2610.34625" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Proportional Representation in Temporal Voting with Ranked Preferences</b><br>
+              <i>Noam Hazon, Leora Schmerler, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C40</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2609.30555" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Online Fair Division under an Oblivious Adversary</b><br>
+              (&#9830;) <i>Saar Cohen*, <b>Nicholas Teh</b>*, Michael J. Wooldridge</i><br>
+              <a href="#pubs" class="badge badge-success">C39</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2609.28333" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Strengthening Proportionality in Participatory Budgeting with Additive Utilities</b><br>
+              <i>Tzeh Yuan Neoh, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C38</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2609.08888" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Weighted Fair Division of Indivisible Mixed Manna</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C37</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) 2027 [ <a href="https://arxiv.org/abs/2609.01580" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
+            <li class="list-group-item">
+              <b>Shortlisting with Rankings and Approvals</b><br>
+              <i>Grzegorz Pierczyński, Stanisław Szufa, <b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C36</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) (Findings) 2027 [To Appear]
+            </li>
+            <li class="list-group-item">
+              <b>Maximin Share Allocations Beyond Weakly Lexicographic Valuations</b><br>
+              <i><b>Nicholas Teh</b></i><br>
+              <a href="#pubs" class="badge badge-success">C35</a> 26th International Conference on Autonomous Agents and Multiagent Systems (<b><span style="color: #002147;">AAMAS</span></b>) (Findings) 2027 [ <a href="https://arxiv.org/abs/2610.00159" target="blank"><img src="img/arxiv.png" style="width:15px;height:15px;"></a> ]
+            </li>
             <li class="list-group-item">
               <b>Strengthening Full Justified Representation in Approval-Based Committee Elections</b><br>
               <i><b>Nicholas Teh</b></i><br>
